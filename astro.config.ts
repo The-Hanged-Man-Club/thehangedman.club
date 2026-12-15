@@ -1,5 +1,4 @@
 import { defineConfig } from "astro/config";
-import favicons from "astro-favicons";
 import icon from "astro-icon";
 import metaTags from "astro-meta-tags";
 import netlify from "@astrojs/netlify";
@@ -32,7 +31,6 @@ export default defineConfig({
     }),
     sitemap(),
     metaTags(),
-    favicons(),
     robotsTxt({
       policy: [
         {
@@ -202,4 +200,5 @@ export default defineConfig({
   },
 
   adapter: netlify(),
+  session: false,
 });
