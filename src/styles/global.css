@@ -277,21 +277,26 @@ Keeps the ✦ marker from the old theme
 BLOG POSTS
 ============================================================ */
 
-.preview {
-  @apply bg-cream-deep! dark:bg-coffee-deeper! border-cream-border dark:border-coffee-raised outline-cream-bg dark:outline-coffee-bg rounded-lg p-10 outline-[5px] outline-offset-[-15px];
+.sl-blog-posts {
+  @apply bg-cream-dim dark:bg-coffee-dim! border-cream-border dark:border-coffee-raised outline-cream-bg dark:outline-coffee-bg rounded-lg p-10 outline-[5px] outline-offset-[-15px];
 }
-
-.preview header {
+.sl-blog-preview header {
   @apply bg-transparent! p-2.5;
 }
 
-.preview-link {
-  @apply mb-0!;
-}
-.preview-link h2 {
-  @apply hover:text-cream-accent! dark:hover:text-coffee-accent! mb-2.5 pb-2.5 font-sans text-3xl! text-black! dark:text-white!;
+.sl-blog-preview-link,
+.sl-blog-preview-title {
+  @apply hover:text-cream-accent! dark:hover:text-coffee-accent! mb-0! pb-0! font-sans text-3xl! text-black! dark:text-white!;
 }
 
-.metadata-alt {
+.sl-blog-metadata-items {
+  @apply text-right;
+}
+
+.sl-blog-metadata-date {
+  @apply text-cream-teal dark:text-coffee-teal;
+}
+
+.sl-blog-metadata-secondary {
   @apply text-cream-gold! dark:text-coffee-gold!;
 }
