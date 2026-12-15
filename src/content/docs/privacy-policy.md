@@ -16,7 +16,7 @@ pagefind: false
 
 # Privacy Policy — The Hanged Man Club
 
-**Last updated:** December 14, 2026  
+**Last updated:** [DATE]  
 **Organisation:** The Hanged Man Club  
 **Website:** https://thehangedman.club  
 **Contact:** admin@thehangedman.club
@@ -117,8 +117,7 @@ Under GDPR, you have the following rights:
 - **Restriction**
 - **Portability**
 - **Objection**
-- **Complaint** to the Swedish Authority for Privacy Protection (IMY) at
-  https://www.imy.se
+- **Complaint** to IMY
 
 To exercise your rights, contact us at: admin@thehangedman.club
 
